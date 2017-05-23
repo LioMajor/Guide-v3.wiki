@@ -1,4 +1,4 @@
-### Tutorial zum installieren boot9strap
+### Tutorial zum installieren von boot9strap
 
 boot9strap kann nur über DSiWare (solange die Spiele verfügbar sind)               
 oder HardwareMod installiert werden bei FIRMWARE 11.4 oder höher.           
