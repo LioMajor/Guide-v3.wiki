@@ -10,7 +10,7 @@ Ist boot9strap installiert, kann die Konsole auf FW 11.4 geupdated werden!
 Wer ***Gateway*** einsetzen möche, bitte die aktuellste Launcher.DAT verwenden      
 und den emuNAND maximal bis Firmware ***11.2*** updaten (z.B. per [CTR Transfer](https://github.com/LioMajor/Guide-v3/wiki/CTR-Transfer)).           
         
-**Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v3/wiki/Voraussetzung)!)    
+**Einleitung:** ([Beachtet die Voraussetzungen](https://github.com/liomajor/Guide-v3/wiki/Voraussetzung)!)    
 
 **Zeitaufwand ca. 30 Minuten**    
          
