@@ -76,7 +76,7 @@ Verwendung mit sysNAND: (Es wird kein emuNAND genutzt)
      durch die Systemeinstellungen auf die neueste Version              
 
 Ein gezieltes Update auf eine bestimmte Version kann mit                 
-sysUPDATER + CIA Dateien oder einem CTR Transfer gemacht             
+sysUPDATER + CIA Dateien oder einem [CTR Transfer](https://github.com/LioMajor/Guide-v3/wiki/CTR-Transfer) gemacht             
 werden.               
 
 -------------------------------------------------
