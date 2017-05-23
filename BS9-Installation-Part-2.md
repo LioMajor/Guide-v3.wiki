@@ -124,3 +124,21 @@ Die Speicherkarte kann jetzt wieder eingelegt werden,
 und ab jetzt kann mit oder ohne die Konsole booten!             
 
 **Die Installation ist somit abgeschlossen!**
+
+-------------------------------------------------
+
+### Vordefinierte Tastenbelegung (halten beim einschalten):
+```
+Einschalten = Luma3DS
+Select      = Luma3DS Config
+DPAD DOWN   = Gateway
+DPAD UP     = CTR BootManager
+A           = Decrypt9
+B           = GodMode9
+X           = Hourglass9
+
+Für Gateway
+
+Menu           = Gateway booten, sowie das Logo erscheint > L + SELECT halten
+Update forcen  = Gateway booten, sowie das Logo erscheint > R + SELECT halten
+````
