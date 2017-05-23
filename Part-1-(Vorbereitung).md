@@ -13,4 +13,4 @@ nicht richtig startet und Ihr es erneut probieren müsst.
 2. Kopiert den Inhalt von `FUER-DIE-SPEICHERKARTE` in das Hauptverzeichnis der Speicherkarte.     
 3. Legt die Speicherkarte in eure Konsole ein   
 
-Weiter geht es mit Part 2: [Backup vom NAND erstellen](https://github.com/liomajor/Guide-v3/wiki/Part-2-(NAND_BACKUP))
+Weiter geht es mit Part 2: [Backup vom NAND erstellen](https://github.com/LioMajor/Guide-v3/wiki/Part-2-(NAND-BACKUP-ERSTELLEN))
