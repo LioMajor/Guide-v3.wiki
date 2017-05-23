@@ -24,4 +24,4 @@ hinaus wird ein HardwareMOD benötigt dazu!
 4. Scrollt runter auf `NAND.BIN` und drückt `A`
 5. Wählt `Copy to 0:/gm9out` aus und wartet bis die Datei gesichert ist
 
-Weiter geht es mit Part 3: [Boot9Strap installieren](https://github.com/LioMajor/Guide-v3/wiki/Part-3-(Boot9Strap installieren))
+Weiter geht es mit Part 3: [Boot9Strap installieren](https://github.com/LioMajor/Guide-v3/wiki/Part-3-(Boot9Strap%20installieren))
