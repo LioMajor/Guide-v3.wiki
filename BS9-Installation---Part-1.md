@@ -4,8 +4,9 @@
   * C - BS9 installieren
   * D - Daten sichern
   * E - Aufräumen
-  * F - Updaten (optional emuNAND erstellen)
-  * G - FBI installieren
+  * F - emuNAND erstellen (optional)
+  * G - Updaten
+  * H - FBI installieren
 
 Schliesst das Netzteil an eure Konsole an mit diese dauerhaft mit   
 Strom versorgt ist!    
