@@ -2,10 +2,9 @@
 
 boot9strap kann nur über DSiWare (solange die Spiele verfügbar sind)               
 oder HardwareMod installiert werden bei FIRMWARE 11.4 oder höher.           
-             
 
-**Nur für EUR**
-
+Eine Software Installation ist möglich bis FIRMWARE 11.3
+            
 Ist boot9strap installiert, kann die Konsole auf FW 11.4 geupdated werden!         
 Wer ***Gateway*** einsetzen möche, bitte die aktuellste Launcher.DAT verwenden      
 und den emuNAND maximal bis Firmware ***11.2*** updaten.           
