@@ -141,4 +141,8 @@ Für Gateway
 
 Menu           = Gateway booten, sowie das Logo erscheint > L + SELECT halten
 Update forcen  = Gateway booten, sowie das Logo erscheint > R + SELECT halten
+
+arm9 / arm11 / otp.bin dumpen (wird still gemacht ohne Anzeige dazu)
+
+START + SELECT + X = Erstellen von boot9.bin / boot11.bin / otp.bin in /boot9strap
 ````
