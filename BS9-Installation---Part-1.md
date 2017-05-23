@@ -82,7 +82,10 @@ _Für Firmware 4.0-XX bis 8.1-XX_
    * `http://www.reboot.ms/3ds/load.html?Launcher.dat`               
    **Probiert falls notwendig alle URL's aus!**
 3. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
-   hat, muss der abgebildete Tastencode eingegeben werden zur Installation.  
+   hat, muss der abgebildete Tastencode eingegeben werden zur Installation.          
+4. Ist die Installation fertig, kopiert falls Ihr Gateway nutzen möchtet         
+   mit BS9 die Launcher.DAT wieder auf die Speicherkarte von:       
+   `FUER-DIE-SPEICHERKARTE\Launcher.DAT` (Datei überschreiben)   
 
 _Für Firmware 9.0-XX bis 11.3-XX_
 
