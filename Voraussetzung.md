@@ -32,4 +32,4 @@ umbenennen von Dateien stattfinden!
 Wenn alles richtig gemacht wird, gibt es keinen Datenverlust.      
 Alle Daten sind weiter verwendbar nach BS9 Installation!!!      
 
-Weiter geht es mit: [Part1 - Vorbereitungen](https://github.com/liomajor/Guide-v3/wiki/Part-1-(Vorbereitung))
+Weiter geht es mit: [Der BS9 Installation](https://github.com/LioMajor/Guide-v3/wiki/BS9-Installation---Part-1)
