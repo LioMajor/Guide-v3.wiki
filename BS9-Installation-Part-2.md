@@ -1,10 +1,12 @@
-## D - Daten sichern
+### D - Daten sichern
 
 Kopiert den `boot9strap` Ordner und die `NAND.BIN / SHA`                 
 von der Speicherkarte an einen sicheren Ort mit Ihr die            
 Daten **NIEMALS** verliert!             
 
-## E - Aufräumen
+-------------------------------------------------
+
+### E - Aufräumen
 
 Folgendes kann von der Speicherkarte entfernt werden             
 wenn die wichtigen Dateien bereits gesichert wurden:       
@@ -17,5 +19,108 @@ wenn die wichtigen Dateien bereits gesichert wurden:
 * alle .dat / .bin / .m4a / Dateien          
   (ausser **Launcher.dat** wenn Gateway benutzt wird)
 
+-------------------------------------------------
 
+### F - emuNAND erstellen (z.B. für Gateway Nutzer):            
 
+**Wer keinen emuNAND einsetzen will, kann diesen Punkt überspringen!**
+
+  1. Sichert den Inhalt der Speicherkarte auf den PC          
+  2. Startet die Konsole mit gedrückten `DPAD OBEN`
+  3. Wählt emuNAND9 aus der Liste aus und startet es mit `A`  
+  4. Setzt einen NAND ein in die Speicherkarte über `Complete XX NAND Setup`    
+     XX = emu (**für Gateway Nutzer!**) oder red (wenn nur eine CFW laufen soll).        
+     Kommt eine Fehlermeldung, kann die ignoriert und weiter gemacht werden!      
+     **Ist das fertig, ist die Speicherkarte leer!!!**    
+  5. Schaltet die Konsole aus und kopiert die Dateien   
+     vom PC zurück auf die Speicherkarte    
+
+-------------------------------------------------
+
+### G - Luma3DS confen / Firmware updaten
+
+**NIEMALS WENN GATEWAY ODER EZFLASH GESTARTET              
+WURDE ÜBER DAS INTERNET DEN SYSNAND UPDATEN!**
+
+Aktuell ist Gateway nur bis FW 11.2 kompatibel!
+
+Je nach dem ob ein emu oder sysNAND vewendet wird, muss                   
+das Update in dem jeweiligen NAND gemacht werden zum               
+aktualisieren der Konsole!              
+
+Verwendung mit emu/redNAND:            
+
+  1. Schaltet die Konsole ein    
+  2. Luma3DS startet beim ersten mal in sein Config Menu    
+     (Alternativ beim einschalten `SELECT` halten)
+  3. Macht bei folgenden Punkten Haken rein:    
+     `(X) Autoboot emuNAND`            
+     `(X) Show NAND or user string in System Settings`           
+     Optional (nicht zwingend):            
+     `New 3DS CPU Clock+L2(X)` (Nur bei einem new3DS!)    
+     `Splash Before(X)`    
+  4. Drückt die `START` Taste zum speichern und starten     
+  5. Nach dem der emu/red NAND gestartet hat, updated diesen    
+     durch die Systemeinstellungen auf die neueste Version    
+
+Verwendung mit sysNAND: (Es wird kein emuNAND genutzt)             
+
+  1. Macht wie bei emu/redNAND Punkt 1-2          
+  2. Macht bei folgenden Punkt einen Haken rein:  
+     `(X) Show NAND or user string in System Settings`  
+     Optional (nicht zwingend):            
+     `New 3DS CPU Clock+L2(X)` (Nur bei einem new3DS!)    
+     `Splash Before(X)`          
+  3. Drückt die `START` Taste zum speichern und starten     
+  4. Nach dem die Konsole gestartet hat, updated diese    
+     durch die Systemeinstellungen auf die neueste Version              
+
+Ein gezieltes Update auf eine bestimmte Version kann mit                 
+sysUPDATER + CIA Dateien oder einem CTR Transfer gemacht             
+werden.               
+
+-------------------------------------------------
+
+### H - FBI in die Health & Safety installieren:
+
+  1. Startet die Konsole mit gedrückten `DPAD OBEN`           
+  2. Öffnet aus der Liste `GodMode9`           
+  3. Geht auf `SDCARD` und wechselt in den `CIA` Ordner            
+  4. Drückt `A` auf die `FBI.CIA` und wählt            
+     `CIA image options > Mount image to drive`            
+  5. Bei der `.app` `A` drücken und            
+     `NCCH Image Options > Inject to H&S` auswählen             
+     Wird eine Auswahl angezeigt ob in sys oder emuNAND            
+     installiert werden soll, wählt aus in welchen NAND FBI          
+     jetzt injeziert werden soll!           
+  6. Entsperrt `(LVL1)` (`A` drücken und Code eingeben)           
+
+Ist das abgeschlossen, wurden die Sicherheitsinformationen (Dreieck) mit FBI getauscht.
+
+Eine neue Firmware kann FBI wieder entfernen wenn das Update die                        
+Sicherheitsinformationen aktualisiert. GGF. erneut installieren!               
+
+-------------------------------------------------
+
+### I - Die Konsole bootbar machen ohne Speicherkarte           
+
+1. Haltet `DPAD OBEN` beim einschalten gedrückt um das Bootmenü zu öffnen                 
+2. Startet `GodMode9`            
+3. Wählt die `SDCARD` aus (`A` zum wechseln und `B` für zurück)               
+4. Stellt den Cursor auf luma's `boot.firm` und drückt `Y`               
+5. Geht mit `B` ganz zurück und wählt dann `SYSNAND CTRNAND` aus             
+6. Drückt erneut `Y` und wählt dann `Copy path(s)` aus              
+7. Bestätigt das unlocken mit `A` und gebt die verlangte Tastenfolge ein            
+8. Haltet den `R` Trigger fest und drückt `START` (Konsole schaltet sich ab)            
+9. Entfernt die Speicherkarte und schaltet die Konsole mit gedrückter `SELECT`                 
+   wieder Taste ein (Luma's Konfigurationsmenü öffnet sich)                                 
+10. Legt **optional** (nicht zwingend) folgende Konfiguration fest:             
+    `(X) Enable game patching`          
+    `(X) Show NAND or user string in System Settings`              
+    `New 3DS CPU Clock+L2(X) (Nur bei einem new3DS!)`                  
+11. Speichert mit `START` die Einstellungen (Konsole bootet)                
+
+Die Speicherkarte kann jetzt wieder eingelegt werden,              
+und ab jetzt kann mit oder ohne die Konsole booten!             
+
+**Die Installation ist somit abgeschlossen!**
