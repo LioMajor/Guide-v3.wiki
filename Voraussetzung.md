@@ -17,7 +17,7 @@
 * Das BS9 Pack - 1.0: [MD5 - NOCH IM AUFBAU](https://NOCH_IM_AUFBAU)    
   (Es wird zum entpacken ein aktuelles RAR5 benötigt)               
 
-Alternativ: Einen 2/(n)3DS (XL) mit max. FW 11.3 & A9LH         
+Alternativ: Einen 2/(n)3DS (XL) mit A9LH installiert         
 
 **Hinweis:**    
 
