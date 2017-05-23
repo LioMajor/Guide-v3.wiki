@@ -4,7 +4,8 @@
   (Ab FW 11.4 wird ein DSi Spiel oder HardwareMOD benötigt)          
 
 * Bis maximal FW 11.3 kann über verschiedene Möglichkeiten BS9 installiert           
-  werden (FW 4.X / 6.X MSET Exploit | 4.X - 8.1 Browser | 9.X - 11.3 [HBL](https://github.com/liomajor/Guide-v3/wiki/HBL-starten))          
+  werden (FW 4.X / 6.X NDS Flashkarte | 4.X - 8.1 Browser | 9.X - 11.3 [HBL](https://github.com/liomajor/Guide-v3/wiki/HBL-starten))          
+  
 
 * Das Netzteil eurer Konsole    
 
