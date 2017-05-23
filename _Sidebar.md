@@ -11,7 +11,7 @@
  
 
 [Der Alltagsgebrauch](https://github.com/liomajor/Guide-v3/wiki/Alltagsgebrauch)    
-[Tools updaten](https://github.com/LioMajor/Guide-v3/wiki/Tools-updaten)
+[Tools updaten](https://github.com/LioMajor/Guide-v3/wiki/Tools-updaten)                 
 [Software - Was ist was?](https://github.com/liomajor/Guide-v3/wiki/Software-Was-ist-was)    
 [NAND voneinander trennen](https://github.com/liomajor/Guide-v3/wiki/NAND-Trennen)    
 [Software Installieren](https://github.com/liomajor/Guide-v3/wiki/Software-Installation)    
