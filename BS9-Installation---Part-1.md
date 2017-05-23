@@ -8,6 +8,7 @@
   * F - emuNAND erstellen (optional)
   * G - Luma3DS confen / Firmware updaten
   * H - FBI installieren
+  * I - Die Konsole bootbar machen ohne Speicherkarte
 
 -------------------------------------------------
 
@@ -155,4 +156,4 @@ Sollte die Installation fehlschlagen und die Konsole nicht
 mehr booten, wird ein HardwareMOD benötigt um das zu           
 beheben!        
 
-Weiter geht es mit: [BS9 Installation - Part 2](https://github.com/LioMajor/Guide-v3/wiki/BS9%20Installation%20-%20Part%202)
+Weiter geht es mit: [BS9 Installation - Part 2](https://github.com/LioMajor/Guide-v3/wiki/BS9-Installation-Part-2)
