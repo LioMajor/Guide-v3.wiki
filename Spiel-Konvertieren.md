@@ -1,4 +1,4 @@
-Decrypt9 lässt sich ohne A9LH über den Homebrew Launcher starten,           
+Decrypt9 lässt sich ohne BS9 über den Homebrew Launcher starten,           
 oder wer bereits BS9 hat, kann Decrypt9 direkt ausführen. Z.B.            
 über einen BootManager wie hier im Tutorial verwendet wird!             
 
