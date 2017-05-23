@@ -6,7 +6,7 @@
   * D - Daten sichern
   * E - Aufräumen
   * F - emuNAND erstellen (optional)
-  * G - Updaten
+  * G - Luma3DS confen / Firmware updaten
   * H - FBI installieren
 
 -------------------------------------------------
