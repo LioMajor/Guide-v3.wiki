@@ -15,7 +15,7 @@ nicht richtig startet und Ihr es erneut probieren müsst.
 
 ## A - Die Vorbereitung:    
    
-1. Entpackt das BS9 Pack (RAR5!) nach 'C:\' (Siehe: [Voraussetzung](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung))    
+1. Entpackt das BS9 Pack (RAR5!) nach 'C:\' (Siehe: [Voraussetzung](https://github.com/liomajor/Guide-v3/wiki/Voraussetzung))    
    Es wird empfohlen:    
    - Die Speicherkarte zu formatieren mit dem [HP FORMATIERUNGS TOOL](http://www.pcwelt.de/downloads/HP-USB-Disk-Storage-Format-Tool-561721.html)               
      D.h. sofern Dateien darauf enthalten sind, diese auf den PC zwischen zu sichern!            
