@@ -2,8 +2,8 @@
   * A - Vorbereiten
   * B - NAND Backup erstellen
   * C - BS9 installieren
-  * D - Aufräumen
-  * E - Daten sichern
+  * D - Daten sichern
+  * E - Aufräumen
   * F - Updaten (optional emuNAND erstellen)
   * G - FBI installieren
 
