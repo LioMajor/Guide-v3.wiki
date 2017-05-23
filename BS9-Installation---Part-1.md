@@ -30,7 +30,25 @@ hinaus wird ein HardwareMOD benötigt dazu!
 
 -------------------------------------------------
 
-## B - NAND BACKUP (ohne A9LH mit dem Browser)
+## B - NAND BACKUP (Flashkarte / MSET Exploit)
+
+_Für Firmware 4.X oder 6.X_
+
+1. Kopiert `Tools\Decrypt9WIP\Decrypt9WIP.nds`            
+   auf die Speicherkarte von eurer NDS Flashkarte             
+2. Startet die NDS Datei über die NDS Flashkarte         
+3. Installiert je nach FW 4.X oder 6.X den passenden            
+   MSET Exploit zu der vorhandenen Firmware           
+4. Ruft den MSET Exploit nach Neustart der Konsole auf             
+   (`System Einstellungen > Allgemeine Einstellungen >`              
+   `Nutzereinstellungen > Nintendo DS Nutzereinstellungen`)
+   (Decrypt9 startet jetzt!)
+5. Geht auf `SysNAND Options > SysNAND BACKUP / Restore... > NAND Backup`
+6. Drückt `A` zum starten von dem Backup
+7. Wartet bis das Backup fertig ist
+
+## B - NAND BACKUP (Browser)
+
 _Für Firmware 4.0-XX bis 8.1-XX_
 
 1. Überschreibt die `Launcher.DAT` auf der Speicherkarte           
@@ -41,11 +59,14 @@ _Für Firmware 4.0-XX bis 8.1-XX_
    * `http://go.gateway-3ds.com/`
    * `http://www.reboot.ms/3ds/load.html?Launcher.dat`               
    **Probiert falls notwendig alle URL's aus!**
+   (Decrypt9 startet jetzt!)
 3. Geht auf `SysNAND Options > SysNAND BACKUP / Restore... > NAND Backup`
 4. Drückt `A` zum starten von dem Backup
 5. Ist das Backup fertig, kopiert falls Ihr Gateway nutzen möchtet         
    mit BS9 die Launcher.DAT wieder auf die Speicherkarte von:       
    `FUER-DIE-SPEICHERKARTE\Launcher.DAT` (Datei überschreiben)            
+
+## B - NAND BACKUP (HBL)
 
 _Für Firmware 9.0-XX bis 11.3-XX_
 
@@ -69,7 +90,23 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 
 -------------------------------------------------
 
-## C - Boot9Strap installieren ohne A9LH
+## C - Boot9Strap installieren (Flashkarte / MSET Exploit)
+
+_Für Firmware 4.X oder 6.X_
+
+1. Kopiert `Tools\SafeB9SInstaller\SafeB9SInstaller.nds`            
+   auf die Speicherkarte von eurer NDS Flashkarte             
+2. Startet die NDS Datei über die NDS Flashkarte         
+3. Installiert je nach FW 4.X oder 6.X den passenden            
+   MSET Exploit zu der vorhandenen Firmware           
+4. Ruft den MSET Exploit nach Neustart der Konsole auf             
+   (`System Einstellungen > Allgemeine Einstellungen >`              
+   `Nutzereinstellungen > Nintendo DS Nutzereinstellungen`)
+   (Safe B9S Installer startet jetzt!)
+5. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
+   hat, muss der abgebildete Tastencode eingegeben werden zur Installation.  
+
+## C - Boot9Strap installieren (Browser)
 
 _Für Firmware 4.0-XX bis 8.1-XX_
 
@@ -81,11 +118,14 @@ _Für Firmware 4.0-XX bis 8.1-XX_
    * `http://go.gateway-3ds.com/`
    * `http://www.reboot.ms/3ds/load.html?Launcher.dat`               
    **Probiert falls notwendig alle URL's aus!**
+   (Safe B9S Installer startet jetzt!)
 3. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
    hat, muss der abgebildete Tastencode eingegeben werden zur Installation.          
 4. Ist die Installation fertig, kopiert falls Ihr Gateway nutzen möchtet         
    mit BS9 die Launcher.DAT wieder auf die Speicherkarte von:       
    `FUER-DIE-SPEICHERKARTE\Launcher.DAT` (Datei überschreiben)   
+
+## C - Boot9Strap installieren (HBL)
 
 _Für Firmware 9.0-XX bis 11.3-XX_
 
