@@ -59,7 +59,7 @@ _Für Firmware 4.0-XX bis 8.1-XX_
 1. Überschreibt die `Launcher.DAT` auf der Speicherkarte           
    mit der von `TOOLS\Decrypt9WIP\Launcher.dat`         
 2. Öffnet eine der folgenden URL's um Decrypt9 zu starten
-   * `https://dukesrg.github.io/?SafeB9SInstaller.dat`
+   * `https://dukesrg.github.io/?Decrypt9WIP.dat`
    * `http://dukesrg.dynu.net/3ds/rop?GW17567.dat&Launcher.dat`
    * `http://go.gateway-3ds.com/`
    * `http://www.reboot.ms/3ds/load.html?Launcher.dat`               
