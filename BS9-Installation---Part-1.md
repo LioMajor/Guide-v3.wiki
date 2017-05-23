@@ -1,4 +1,5 @@
-**Was gemacht werden muss:**
+### Was gemacht werden muss:
+
   * A - Vorbereiten
   * B - NAND Backup erstellen
   * C - BS9 installieren
@@ -8,13 +9,15 @@
   * G - Updaten
   * H - FBI installieren
 
+-------------------------------------------------
+
 Schliesst das Netzteil an eure Konsole an mit diese dauerhaft mit   
 Strom versorgt ist!    
    
 Exploits sind nie unfehlbar, es kann dazu kommen das Hombrew   
 nicht richtig startet und Ihr es erneut probieren müsst.    
 
-## A - Die Vorbereitung:    
+### A - Die Vorbereitung:    
    
 1. Entpackt das BS9 Pack (RAR5!) nach 'C:\' (Siehe: [Voraussetzung](https://github.com/liomajor/Guide-v3/wiki/Voraussetzung))    
    Es wird empfohlen:    
@@ -31,7 +34,7 @@ hinaus wird ein HardwareMOD benötigt dazu!
 
 -------------------------------------------------
 
-## B - NAND BACKUP (Flashkarte / MSET Exploit)
+### B - NAND BACKUP (Flashkarte / MSET Exploit)
 
 _Für Firmware 4.X oder 6.X_
 
@@ -48,7 +51,7 @@ _Für Firmware 4.X oder 6.X_
 6. Drückt `A` zum starten von dem Backup
 7. Wartet bis das Backup fertig ist
 
-## B - NAND BACKUP (Browser)
+### B - NAND BACKUP (Browser)
 
 _Für Firmware 4.0-XX bis 8.1-XX_
 
@@ -67,7 +70,7 @@ _Für Firmware 4.0-XX bis 8.1-XX_
    mit BS9 die Launcher.DAT wieder auf die Speicherkarte von:       
    `FUER-DIE-SPEICHERKARTE\Launcher.DAT` (Datei überschreiben)            
 
-## B - NAND BACKUP (HBL)
+### B - NAND BACKUP (HBL)
 
 _Für Firmware 9.0-XX bis 11.3-XX_
 
@@ -81,7 +84,7 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 7. Scrollt runter auf `NAND.BIN` und drückt `A`
 8. Wählt `Copy to 0:/gm9out` aus und wartet bis die Datei gesichert ist
 
-## B - NAND BACKUP mit A9LH
+### B - NAND BACKUP mit A9LH
 
 1. Schaltet die Konsole ein und der BootManager öffnet sich
 2. Startet aus der Liste `GodMode9`
@@ -91,7 +94,7 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 
 -------------------------------------------------
 
-## C - Boot9Strap installieren (Flashkarte / MSET Exploit)
+### C - Boot9Strap installieren (Flashkarte / MSET Exploit)
 
 _Für Firmware 4.X oder 6.X_
 
@@ -107,7 +110,7 @@ _Für Firmware 4.X oder 6.X_
 5. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
    hat, muss der abgebildete Tastencode eingegeben werden zur Installation.  
 
-## C - Boot9Strap installieren (Browser)
+### C - Boot9Strap installieren (Browser)
 
 _Für Firmware 4.0-XX bis 8.1-XX_
 
@@ -126,7 +129,7 @@ _Für Firmware 4.0-XX bis 8.1-XX_
    mit BS9 die Launcher.DAT wieder auf die Speicherkarte von:       
    `FUER-DIE-SPEICHERKARTE\Launcher.DAT` (Datei überschreiben)   
 
-## C - Boot9Strap installieren (HBL)
+### C - Boot9Strap installieren (HBL)
 
 _Für Firmware 9.0-XX bis 11.3-XX_
 
@@ -139,7 +142,7 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 6. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
    hat, muss der abgebildete Tastencode eingegeben werden zur Installation.               
 
-## C - Boot9Strap installieren mit A9LH
+### C - Boot9Strap installieren mit A9LH
 
 1. Schaltet die Konsole ein und der BootManager öffnet sich
 2. Startet aus der Liste `Safe BS9 Installer`
