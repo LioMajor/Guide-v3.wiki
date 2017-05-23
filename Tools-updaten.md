@@ -18,3 +18,5 @@ folgt:
    Hourglass9.firm  > \luma\payloads\x_Hourglass9.firm
    ````
 3. Fertig
+
+Nightly Builds von d0k3 gibt es hier: [Nighlty](https://d0k3.secretalgorithm.com/)
