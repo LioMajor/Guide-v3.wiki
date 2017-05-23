@@ -4,7 +4,8 @@
   * C - BS9 installieren
   * D - Aufräumen
   * E - Daten sichern
-  * F - Updaten
+  * F - Updaten (optional emuNAND erstellen)
+  * G - FBI installieren
 
 Schliesst das Netzteil an eure Konsole an mit diese dauerhaft mit   
 Strom versorgt ist!    
@@ -29,7 +30,24 @@ hinaus wird ein HardwareMOD benötigt dazu!
 
 -------------------------------------------------
 
-## B - Backup ohne bestehender CFW oder A9LH erstellen
+## B - NAND BACKUP (ohne A9LH mit dem Browser)
+_Für Firmware 4.0-XX bis 8.1-XX_
+
+1. Überschreibt die `Launcher.DAT` auf der Speicherkarte           
+   mit der von `TOOLS\Decrypt9WIP\Launcher.dat`         
+2. Öffnet eine der folgenden URL's um Decrypt9 zu starten
+   * `https://dukesrg.github.io/?SafeB9SInstaller.dat`
+   * `http://dukesrg.dynu.net/3ds/rop?GW17567.dat&Launcher.dat`
+   * `http://go.gateway-3ds.com/`
+   * `http://www.reboot.ms/3ds/load.html?Launcher.dat`               
+   **Probiert falls notwendig alle URL's aus!**
+3. Geht auf `SysNAND Options > SysNAND BACKUP / Restore... > NAND Backup`
+4. Drückt `A` zum starten von dem Backup
+5. Ist das Backup fertig, kopiert falls Ihr Gateway nutzen möchtet         
+   mit BS9 die Launcher.DAT wieder auf die Speicherkarte von:       
+   `FUER-DIE-SPEICHERKARTE\Launcher.DAT` (Datei überschreiben)            
+
+_Für Firmware 9.0-XX bis 11.3-XX_
 
 1. Startet [HBL](https://github.com/LioMajor/Guide-v3/wiki/HBL-starten)
 2. Führt als erstes `UDSPLOIT` aus
@@ -41,7 +59,7 @@ hinaus wird ein HardwareMOD benötigt dazu!
 7. Scrollt runter auf `NAND.BIN` und drückt `A`
 8. Wählt `Copy to 0:/gm9out` aus und wartet bis die Datei gesichert ist
 
-## B - Backup mit bereits installierten A9LH
+## B - NAND BACKUP mit A9LH
 
 1. Schaltet die Konsole ein und der BootManager öffnet sich
 2. Startet aus der Liste `GodMode9`
@@ -51,7 +69,22 @@ hinaus wird ein HardwareMOD benötigt dazu!
 
 -------------------------------------------------
 
-## C - Boot9Strap installieren ohne bestehenden A9LH
+## C - Boot9Strap installieren ohne A9LH
+
+_Für Firmware 4.0-XX bis 8.1-XX_
+
+1. Überschreibt die `Launcher.DAT` auf der Speicherkarte           
+   mit der von `TOOLS\SafeB9SInstaller\Launcher.dat`         
+2. Öffnet eine der folgenden URL's um Safe BS9 Installer zu starten
+   * `https://dukesrg.github.io/?SafeB9SInstaller.dat`
+   * `http://dukesrg.dynu.net/3ds/rop?GW17567.dat&Launcher.dat`
+   * `http://go.gateway-3ds.com/`
+   * `http://www.reboot.ms/3ds/load.html?Launcher.dat`               
+   **Probiert falls notwendig alle URL's aus!**
+3. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
+   hat, muss der abgebildete Tastencode eingegeben werden zur Installation.  
+
+_Für Firmware 9.0-XX bis 11.3-XX_
 
 1. Startet [HBL](https://github.com/LioMajor/Guide-v3/wiki/HBL-starten)
 2. Führt als erstes `UDSPLOIT` aus
@@ -62,7 +95,7 @@ hinaus wird ein HardwareMOD benötigt dazu!
 6. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
    hat, muss der abgebildete Tastencode eingegeben werden zur Installation.               
 
-## C - Boot9Strap installieren mit bestehenden A9LH
+## C - Boot9Strap installieren mit A9LH
 
 1. Schaltet die Konsole ein und der BootManager öffnet sich
 2. Startet aus der Liste `Safe BS9 Installer`
