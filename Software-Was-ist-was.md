@@ -1,5 +1,5 @@
 Der Unterschied ist der Einstieg mit die Software verwendet    
-werden kann. boot9strab bietet hier den schnellsten und    
+werden kann. boot9strap bietet hier den schnellsten und    
 einfachsten Weg.    
 ```    
 .3DSX wird durch den Homebrew Launcher gestartet (SDKARTE:\3DS\)
