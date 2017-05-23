@@ -1,9 +1,11 @@
 ### Voraussetzung:               
-* Einen 2/(n)3DS(xl) bis maximal FW 11.3 (***EUR***)    
-* Bei FW 11.4 oder höher wird ein HardwareMOD benötigt oder passendes DSi Spiel
 
-* Ihr müsst den Homebrew Launcher starten können ([Homebrew Launcher](https://github.com/liomajor/Guide-v2/wiki/HBL-starten))                                            
-               
+* Über einen HardwareMOD kann jederzeit BS9 installiert werden             
+  (Ab FW 11.4 wird ein DSi Spiel oder HardwareMOD benötigt)          
+
+* Bis maximal FW 11.3 kann über verschiedene Möglichkeiten BS9 installiert           
+  werden (FW 4.X / 6.X MSET Exploit | 4.X - 8.1 Browser | 9.X - 11.3 [HBL](https://github.com/liomajor/Guide-v3/wiki/HBL-starten))          
+
 * Das Netzteil eurer Konsole    
 
 * Eine Speicherkarte mit mindestens 4 GB freien Speicher                   
