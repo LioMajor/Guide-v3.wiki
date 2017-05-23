@@ -1,0 +1,78 @@
+**Was gemacht werden muss:**
+  * A - Vorbereiten
+  * B - NAND Backup erstellen
+  * C - BS9 installieren
+  * D - Aufräumen
+  * E - Daten sichern
+  * F - Updaten
+
+Schliesst das Netzteil an eure Konsole an mit diese dauerhaft mit   
+Strom versorgt ist!    
+   
+Exploits sind nie unfehlbar, es kann dazu kommen das Hombrew   
+nicht richtig startet und Ihr es erneut probieren müsst.    
+
+## A - Die Vorbereitung:    
+   
+1. Entpackt das BS9 Pack (RAR5!) nach 'C:\' (Siehe: [Voraussetzung](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung))    
+   Es wird empfohlen:    
+   - Die Speicherkarte zu formatieren mit dem [HP FORMATIERUNGS TOOL](http://www.pcwelt.de/downloads/HP-USB-Disk-Storage-Format-Tool-561721.html)               
+     D.h. sofern Dateien darauf enthalten sind, diese auf den PC zwischen zu sichern!            
+2. Kopiert den Inhalt von `FUER-DIE-SPEICHERKARTE` in das Hauptverzeichnis der Speicherkarte.     
+3. Legt die Speicherkarte in eure Konsole ein   
+
+**Zur Sicherheit mit ein Backup von dem NAND besteht,                
+erstellen wir hier jetzt eine Sicherheitskopie ('NAND.BIN')!**              
+
+Per Software geht dies bis Firmware 11.3, darüber              
+hinaus wird ein HardwareMOD benötigt dazu!                
+
+-------------------------------------------------
+
+## B - Backup ohne bestehender CFW oder A9LH erstellen
+
+1. Startet [HBL](https://github.com/LioMajor/Guide-v3/wiki/HBL-starten)
+2. Führt als erstes `UDSPLOIT` aus
+3. Wenn der erfolgreich durchgelaufen ist drückt die `START` Taste
+4. Zurück im HBL `SAFEHAX` ausführen            
+   (Es dauert einen Moment und der BootManager öffnet sich)            
+5. Startet aus der Liste `GodMode9`
+6. Geht auf `[S:] SYSNAND VIRTUAL` und drückt `A`
+7. Scrollt runter auf `NAND.BIN` und drückt `A`
+8. Wählt `Copy to 0:/gm9out` aus und wartet bis die Datei gesichert ist
+
+## B - Backup mit bereits installierten A9LH
+
+1. Schaltet die Konsole ein und der BootManager öffnet sich
+2. Startet aus der Liste `GodMode9`
+3. Geht auf `[S:] SYSNAND VIRTUAL` und drückt `A`
+4. Scrollt runter auf `NAND.BIN` und drückt `A`
+5. Wählt `Copy to 0:/gm9out` aus und wartet bis die Datei gesichert ist
+
+-------------------------------------------------
+
+## C - Boot9Strap installieren ohne bestehenden A9LH
+
+1. Startet [HBL](https://github.com/LioMajor/Guide-v3/wiki/HBL-starten)
+2. Führt als erstes `UDSPLOIT` aus
+3. Wenn der erfolgreich durchgelaufen ist drückt die `START` Taste
+4. Zurück im HBL `SAFEHAX` ausführen            
+   (Es dauert einen Moment und der BootManager öffnet sich)            
+5. Startet aus der Liste `Safe BS9 Installer`
+6. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
+   hat, muss der abgebildete Tastencode eingegeben werden zur Installation.               
+
+## C - Boot9Strap installieren mit bestehenden A9LH
+
+1. Schaltet die Konsole ein und der BootManager öffnet sich
+2. Startet aus der Liste `Safe BS9 Installer`
+3. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
+   hat, muss der abgebildete Tastencode eingegeben werden zur Installation.     
+
+BS9 wurde installiert und ist einsatzbereit nach Neustart der Konsole!
+
+Sollte die Installation fehlschlagen und die Konsole nicht             
+mehr booten, wird ein HardwareMOD benötigt um das zu           
+beheben!        
+
+Weiter geht es mit: [BS9 Installation - Part 2](https://github.com/LioMajor/Guide-v3/wiki/BS9%20Installation%20-%20Part%202)
