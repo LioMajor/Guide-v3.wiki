@@ -10,9 +10,9 @@
 * Das Netzteil eurer Konsole    
 
 * Eine Speicherkarte mit mindestens 4 GB freien Speicher                   
-  Es wird empfohlen mindestens eine **leere** frisch formatierte                    
-  Speicherkarte zu verwenden (max. 32 GB SD**HC**) um Fehler                 
-  beim arbeiten mit dem NAND zu vermeiden!                     
+  Es wird empfohlen eine **leere** frisch formatierte Speicherkarte                    
+  zu verwenden (max. 32 GB SD**HC**) um Fehler beim arbeiten mit                 
+  NAND zu vermeiden!                     
 
 * Das BS9 Pack - 1.0: [MD5 - F6768839D7845595373DB5D8C13DED79](https://mega.nz/#!PENmAKoY!7c0gwhRxjPXzAG37Qy-Jj8h9C-vOhB9IpUIQMlWVY1Y)    
   (Es wird zum entpacken ein aktuelles RAR5 benötigt)               
