@@ -1,6 +1,6 @@
 ### Voraussetzung:               
 
-* Über einen HardwareMOD kann jederzeit BS9 installiert werden             
+* Über einen [HardwareMOD](https://github.com/LioMajor/Guide-v3/wiki/BS9-via-HardwareMOD) kann jederzeit BS9 installiert werden             
   (Ab FW 11.4 wird ein DSi Spiel oder HardwareMOD benötigt)          
 
 * Bis maximal FW 11.3 kann über verschiedene Möglichkeiten BS9 installiert           
