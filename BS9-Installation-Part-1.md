@@ -88,9 +88,9 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 ### B - NAND BACKUP mit A9LH
 
 1. Schaltet die Konsole ein und der BootManager öffnet sich                 
-   Sollte der BootManager nicht laden, kann es daran liegen               
+   Sollte die Konsole den sysNAND starten, kann es daran liegen               
    das die **_arm9loaderhax.bin_** wo anders auf der Speicherkarte             
-   erwartet wird, z.B. als `\a9lh\bootmanager\bootctr9.bin`            
+   erwartet wird, z.B. als **_\a9lh\bootmanager\bootctr9.bin_**            
 2. Startet aus der Liste `GodMode9`
 3. Geht auf `[S:] SYSNAND VIRTUAL` und drückt `A`
 4. Scrollt runter auf `NAND.BIN` und drückt `A`
@@ -149,9 +149,9 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 ### C - Boot9Strap installieren mit A9LH
 
 1. Schaltet die Konsole ein und der BootManager öffnet sich
-   Sollte der BootManager nicht laden, kann es daran liegen               
+   Sollte die Konsole den sysNAND starten, kann es daran liegen               
    das die **_arm9loaderhax.bin_** wo anders auf der Speicherkarte             
-   erwartet wird, z.B. als `\a9lh\bootmanager\bootctr9.bin`            
+   erwartet wird, z.B. als **_\a9lh\bootmanager\bootctr9.bin_**            
 2. Startet aus der Liste `Safe BS9 Installer`
 3. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
    hat, muss der abgebildete Tastencode eingegeben werden zur Installation.     
