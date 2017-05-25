@@ -1,7 +1,7 @@
 **Für diesen Teil müsst Ihr bereits einen HardwareMOD installiert haben!**
 
 1. Ladet euch das HardwareMOD Pack herunter: [v1.0](https://mega.nz/#!rMUmFIDJ!2XXfHaZCS-Z4GzbeSkwxDxLojR-4khCh_OsTGBMGKmo)
-2. Entpackt HardwareMOD Pack (winrar5 benötigt!)
+2. Entpackt das HardwareMOD Pack (winrar5 benötigt!)
 3. Verbindet eure Konsole mit dem PC über den HardwareMOD               
    (Wenn der PC ein Laufwerk erkennt, abbrechen klicken! **NICHT FORMATIEREN!**)           
 4. Startet `win32diskimager` und wählt das Laufwerk der Konsole aus
