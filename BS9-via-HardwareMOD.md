@@ -5,11 +5,11 @@
 3. Verbindet eure Konsole mit dem PC über den HardwareMOD               
    (Wenn der PC ein Laufwerk erkennt, abbrechen klicken! **NICHT FORMATIEREN!**)           
 4. Startet `win32diskimager` und wählt das Laufwerk der Konsole aus
-5. Sichert die `nand.bin` mit `read` in den Backup Ordner von dem HardwareMOD               
+5. Sichert die `nand.bin` mit `read` in den `Backup` Ordner von dem HardwareMOD               
    Pack (ggf. muss der Pfad und Name von Hand eingegeben werden)               
-6. Ist die Datei fertig erstellt auf euren PC, kopiert `nand.bin` in den Patch           
+6. Ist die Datei fertig erstellt auf euren PC, kopiert `nand.bin` in den `Patch`           
    Ordner (Das Tool erstellt kein Backup, daher nicht verschieben!!!)        
-7. Kopiert die passende `.firm` Datei zu eurer Firmware in den Patch Ordner
+7. Kopiert die passende `.firm` Datei zu eurer Firmware in den `Patch` Ordner
 8. Benennt die Datei um in `current.firm`
 9. Mit ausführen von `install-b9s.exe` (install-b9s.py MAC/Linux)         
    wird jetzt BS9 in den Nand injeziert.              
