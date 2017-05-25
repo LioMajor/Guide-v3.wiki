@@ -79,7 +79,9 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 2. Führt als erstes `UDSPLOIT` aus
 3. Wenn der erfolgreich durchgelaufen ist drückt die `START` Taste
 4. Zurück im HBL `SAFEHAX` ausführen            
-   (Es dauert einen Moment und der BootManager öffnet sich)            
+   (Es dauert einen Moment und der BootManager öffnet sich)          
+   Sollte `[!] pm init failed!` angezeigt werden, kann bis                
+   FW 11.2 anstelle `UDSPLOIT` `SAFEFAST` verwendet werden                       
 5. Startet aus der Liste `GodMode9`
 6. Geht auf `[S:] SYSNAND VIRTUAL` und drückt `A`
 7. Scrollt runter auf `NAND.BIN` und drückt `A`
@@ -142,6 +144,8 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 3. Wenn der erfolgreich durchgelaufen ist drückt die `START` Taste
 4. Zurück im HBL `SAFEHAX` ausführen            
    (Es dauert einen Moment und der BootManager öffnet sich)            
+   Sollte `[!] pm init failed!` angezeigt werden, kann bis                
+   FW 11.2 anstelle `UDSPLOIT` `SAFEFAST` verwendet werden                       
 5. Startet aus der Liste `Safe BS9 Installer`
 6. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
    hat, muss der abgebildete Tastencode eingegeben werden zur Installation.               
