@@ -89,8 +89,8 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 
 1. Schaltet die Konsole ein und der BootManager öffnet sich                 
    Sollte der BootManager nicht laden, kann es daran liegen               
-   das die arm9loaderhax.bin wo anders auf der Speicherkarte             
-   erwartet wird, z.B. `\a9lh\bootmanager\bootctr9.bin`            
+   das die **_arm9loaderhax.bin_** wo anders auf der Speicherkarte             
+   erwartet wird, z.B. als `\a9lh\bootmanager\bootctr9.bin`            
 2. Startet aus der Liste `GodMode9`
 3. Geht auf `[S:] SYSNAND VIRTUAL` und drückt `A`
 4. Scrollt runter auf `NAND.BIN` und drückt `A`
@@ -150,8 +150,8 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 
 1. Schaltet die Konsole ein und der BootManager öffnet sich
    Sollte der BootManager nicht laden, kann es daran liegen               
-   das die arm9loaderhax.bin wo anders auf der Speicherkarte             
-   erwartet wird, z.B. `\a9lh\bootmanager\bootctr9.bin`            
+   das die **_arm9loaderhax.bin_** wo anders auf der Speicherkarte             
+   erwartet wird, z.B. als `\a9lh\bootmanager\bootctr9.bin`            
 2. Startet aus der Liste `Safe BS9 Installer`
 3. Nachdem der `Safe BS9 Installer` alle Checks erfolgreich abgeschlossen             
    hat, muss der abgebildete Tastencode eingegeben werden zur Installation.     
