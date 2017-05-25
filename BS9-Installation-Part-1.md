@@ -148,7 +148,7 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 
 ### C - Boot9Strap installieren mit A9LH
 
-1. Schaltet die Konsole ein und der BootManager öffnet sich
+1. Schaltet die Konsole ein und der BootManager öffnet sich           
    Sollte die Konsole den sysNAND starten, kann es daran liegen               
    das die **_arm9loaderhax.bin_** wo anders auf der Speicherkarte             
    erwartet wird, z.B. als **_\a9lh\bootmanager\bootctr9.bin_**            
