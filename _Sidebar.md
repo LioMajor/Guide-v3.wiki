@@ -8,7 +8,8 @@
 >[BS9 Installation Part 1](https://github.com/LioMajor/Guide-v3/wiki/BS9-Installation-Part-1)    
 >
 >[BS9 Installation Part 2](https://github.com/LioMajor/Guide-v3/wiki/BS9-Installation-Part-2)    
- 
+>
+>[BS9 via HardwareMOD](https://github.com/LioMajor/Guide-v3/wiki/BS9-via-HardwareMOD)
 
 [Der Alltagsgebrauch](https://github.com/liomajor/Guide-v3/wiki/Alltagsgebrauch)    
 [Tools updaten](https://github.com/LioMajor/Guide-v3/wiki/Tools-updaten)                 
