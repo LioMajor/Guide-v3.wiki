@@ -1,5 +1,7 @@
 ### Voraussetzung:               
 
+* Noch nicht released: Installation / Unbrick via [NDS Flashkarte + Magnet](http://gbatemp.net/threads/poc-using-a-magnet-and-a-ds-flashcart-to-unbrick-a-3ds.472586/) 
+
 * Über einen [HardwareMOD](https://github.com/LioMajor/Guide-v3/wiki/BS9-via-HardwareMOD) kann jederzeit BS9 installiert werden             
           
 * Bis maximal FW 11.3 kann über verschiedene Möglichkeiten BS9 installiert           
