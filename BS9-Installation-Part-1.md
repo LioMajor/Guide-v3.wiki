@@ -23,7 +23,8 @@ nicht richtig startet und Ihr es erneut probieren müsst.
 1. Entpackt das BS9 Pack (RAR5!) nach 'C:\' (Siehe: [Voraussetzung](https://github.com/liomajor/Guide-v3/wiki/Voraussetzung))    
    Es wird empfohlen:    
    - Die Speicherkarte zu formatieren mit dem [HP FORMATIERUNGS TOOL](http://www.pcwelt.de/downloads/HP-USB-Disk-Storage-Format-Tool-561721.html)               
-     D.h. sofern Dateien darauf enthalten sind, diese auf den PC zwischen zu sichern!            
+     D.h. sofern Dateien darauf enthalten sind, diese auf den PC zwischen zu sichern!      
+     Das gilt natürlich auch für den emuNAND falls einer verwendet wird.            
 2. Kopiert den Inhalt von `FUER-DIE-SPEICHERKARTE` in das Hauptverzeichnis der Speicherkarte.     
 3. Legt die Speicherkarte in eure Konsole ein   
 
