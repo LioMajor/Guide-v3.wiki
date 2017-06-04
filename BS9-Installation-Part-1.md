@@ -30,8 +30,16 @@ nicht richtig startet und Ihr es erneut probieren müsst.
 **Zur Sicherheit mit ein Backup von dem NAND besteht,                
 erstellen wir hier jetzt eine Sicherheitskopie ('NAND.BIN')!**              
 
-Per Software geht dies bis Firmware 11.3, darüber              
-hinaus wird ein HardwareMOD benötigt dazu!                
+_Für diejenigen die **A9LH** bereits einsetzen:_
+
+Sollte die Konsole einen **Blackscreen** anzeigen beim starten, liegt das daran das die             
+Startdatei `arm9loaderhax.bin` an einer anderen Stelle oder Name auf der Speicherkarte             
+erwartet wird. Das kann zum Beispiel sein:         
+* SPEICHERKARTE:\arm9loaderhax_si.bin       
+* SPEICHERKARTE:\a9lh\BootManager\bootctr9.bin
+
+Kopiert und/oder benennt in einem solchen Fall die `arm9loaderhax.bin` um mit eure Konsole         
+starten kann. Wenn alles richtig gemacht wurde, öffnet sich der BootManager mit 2 Tools.
 
 -------------------------------------------------
 
@@ -90,9 +98,6 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 ### B - NAND BACKUP mit A9LH
 
 1. Schaltet die Konsole ein und der BootManager öffnet sich                 
-   Sollte die Konsole den sysNAND starten, kann es daran liegen               
-   das die **_arm9loaderhax.bin_** wo anders auf der Speicherkarte             
-   erwartet wird, z.B. als **_\a9lh\bootmanager\bootctr9.bin_**            
 2. Startet aus der Liste `GodMode9`
 3. Geht auf `[S:] SYSNAND VIRTUAL` und drückt `A`
 4. Scrollt runter auf `NAND.BIN` und drückt `A`
