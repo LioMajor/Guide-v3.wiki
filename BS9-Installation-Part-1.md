@@ -32,9 +32,9 @@ erstellen wir hier jetzt eine Sicherheitskopie ('NAND.BIN')!**
 
 _Für diejenigen die **A9LH** bereits einsetzen:_
 
-Sollte die Konsole einen **Blackscreen** anzeigen beim starten, liegt das daran das die             
-Startdatei `arm9loaderhax.bin` an einer anderen Stelle oder Name auf der Speicherkarte             
-erwartet wird. Das kann zum Beispiel sein:         
+Sollte nach dem einschalten der BootManager nicht angezeigt werden (Konsole startet nicht),           
+liegt das daran das die Startdatei `arm9loaderhax.bin` an einer anderen Stelle oder Name auf         
+der Speicherkarte erwartet wird. Das kann zum Beispiel sein:         
 * SPEICHERKARTE:\arm9loaderhax_si.bin       
 * SPEICHERKARTE:\a9lh\BootManager\bootctr9.bin
 
