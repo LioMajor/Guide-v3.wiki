@@ -3,20 +3,21 @@
 Wer keinen emuNAND besitzt, kann seine Speicherkarte nach               
 formatieren 1:1 kopieren. Siehe [Speicherkarte formatieren](https://github.com/LioMajor/Guide-v3/wiki/Speicherkarte-formatieren).
 
-1. Sichern des aktuellen emuNANDs: Startet die Konsole und haltet `DPAD OBEN`                    
-   und wählt `emuNAND9` aus der Liste aus von dem BootManager
-2. `emuNAND Manager Options > Backup emuNAND to File > Namen wählen > Starten`                     
-3. Drückt `SELECT` zum auswerfen der Speicherkarte                  
-4. Kopiert alle Dateien am PC in einen Ordner der Wahl           
-5. Legt die neue Speicherkarte in die Konsole                       
-6. Geht zurück in das Hauptmenü in emuNAND9           
-7. Führt das `Complete EmuNAND Setup` aus mit die Partition erstellt wird            
-(Die neue Speicherkarte hat dann eine sysNAND Kopie als emuNAND!)               
-8. Drückt `SELECT` zum auswerfen der Speicherkarte                  
-9. Kopiert am PC alle Dateien wieder zurück auf die neue Speicherkarte                     
-10. Legt die neue Speicherkarte wieder in die Konsole ein                
-11. Geht zurück in das Hauptmenü in emuNAND9        
-12. `emuNAND Manager Options > Restore file to emuNAND > Namen wählen > Starten`                     
+1. Verbindet eure alte Speicherkarte mit dem PC
+2. Kopiert den gesammten Inhalt auf den PC
+3. Startet das 3ds MultiNAND Tool
+4. Stellt sicher das die richtige Speicherkarte ausgewählt ist
+5. Wählt aus welchen NAND (Number) ihr sichern wollt (per Default 1)
+6. Drückt auf `Extract NAND`
+7. Legt Speicherort und Namen fest und drückt `Speichern`
+8. Schliest das 3ds MultiNAND Tool
+9. Verbindet die neue Speicherkarte mit dem PC
+10. Startet das 3ds MultiNAND Tool
+11. Stellt sicher das die richtige Speicherkarte ausgewählt ist
+12. Wählt aus welchen NAND (Number) ihr injezieren wollt (per Default 1)
+13. Drückt auf `Inject emuNAND`
+14. Wählt den gesicherten emuNAND aus
+15. Ist der NAND injeziert, kopiert die gesicherten Dateien zurück
 
 Ist der 'emuNAND' wiederhergestellt, ist die neue Speicherkarte    
 einsatzbereit. Das Backup kann gesichert oder gelöscht werden.
