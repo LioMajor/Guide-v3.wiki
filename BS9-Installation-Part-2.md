@@ -109,6 +109,7 @@ Sicherheitsinformationen aktualisiert. GGF. erneut installieren!
 4. Geht mit `B` ganz zurück und wählt dann `SYSNAND CTRNAND` aus             
 5. Drückt erneut `Y` und wählt dann `Copy path(s)` aus              
 6. Bestätigt das unlocken mit `A` und gebt die verlangte Tastenfolge ein            
+   Liegt bereits eine boot.firm im NAND, muss die alte überschrieben werden!         
 7. Haltet den `R` Trigger fest und drückt `START` (Konsole schaltet sich ab)            
 8. Entfernt die Speicherkarte und schaltet die Konsole mit gedrückter `SELECT`                 
    wieder Taste ein (Luma's Konfigurationsmenü öffnet sich)                                 
