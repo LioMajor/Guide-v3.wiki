@@ -136,16 +136,10 @@ A           = Decrypt9
 B           = GodMode9
 X           = Hourglass9
 
-Für Gateway
-
 Menu           = Gateway booten, sowie das Logo erscheint > L + SELECT halten
 Update forcen  = Gateway booten, sowie das Logo erscheint > R + SELECT halten
 
-arm9 / arm11 / otp.bin dumpen (wird still gemacht ohne Anzeige dazu)
-
 START + SELECT + X = Erstellen von boot9.bin / boot11.bin / otp.bin in /boot9strap
 
-Luma3DS Menü öffnen (jederzeit möglich)
-
-L + DPAD DOWN + SELECT gleichzeitig drücken
+Luma3DS Menü = L + DPAD DOWN + SELECT gleichzeitig drücken (jederzeit möglich)
 ````
