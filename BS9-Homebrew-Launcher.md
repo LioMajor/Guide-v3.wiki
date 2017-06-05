@@ -12,3 +12,5 @@ Mindestens boot.3dsx 2.0 und Luma3DS v8.0 notwendig!
 8. Beendet `Download-Spiel` und startet es erneut
 
 FYI: Nicht alles ist kompatibel im Homebrew Launcher!
+
+Zum rückgängig machen, startet eure Konsole einfach neu.
