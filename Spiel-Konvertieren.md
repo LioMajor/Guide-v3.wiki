@@ -1,22 +1,34 @@
-Decrypt9 lässt sich ohne BS9 über den Homebrew Launcher starten,           
-oder wer bereits BS9 hat, kann Decrypt9 direkt ausführen. Z.B.            
-über einen BootManager wie hier im Tutorial verwendet wird!             
+### Spielkarte Dumpen oder zu einer CIA konvertieren
 
-### Spielkarte über die Konsole zu CIA konvertieren:
+1. Spielkarte einlegen                
+2. Die `B` Taste halten beim einschalten um GodMode9 zu starten
+3. Geht auf `[C:] GAMECART` und wählt das mit `A` aus
+4. Drückt `A` auf einer der angezeigen TitleID's die mit `.3ds` enden              
+   (_trim.3ds ist eine reduzierte Datei die nur das Spiel enthält)             
+   Zum dumpen von Card2 Spielen, nicht die _trim.3ds verwenden!              
+5. Spiel konvertieren / Datei erstellen:   
 
-1. Aktuelle [Hourglass9](https://github.com/d0k3/Hourglass9/releases) oder [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases) starten           
-2. Spielkarte einlegen                
-3. Gamecart Dumper Options > Dump Cart to CIA                
+   Konvertieren zu einer CIA:                
 
-### 3DS ROM über die Konsole zu CIA konvertieren:            
+    - Wählt mit `A` `NCSD image options...` aus                
+    - Mit `Build CIA from file` wird eine installierbare `.cia` erzeugt                
 
-Alles was sich im files9 Ordner befindet wird konvertiert. **Doppelter Speicherplatz** wird                   
-benötigt zum erstellen der Dateien! Die neue Datei heist dann <name>.3ds.cia im files9 Ordner.              
+   3DS ROM Abbild erstellen:              
 
-1. Kopiert eure .3DS Spieldatei nach `SPEICHERKARTE:/files9`          
-   (Spiele mit 4 GB+ müssen vorher getrimmt werden wegen FAT32)       
-2. Aktuelle [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases) starten            
-3. `Content Decryptor Options > CIA Builder Options > Build CIA from NCCH/NCSD`           
-4. Ist das konvertieren abgeschlossen, muss die Datei umbenannt werden. Dazu mit z.B.            
-   FBI vorher das `.3ds` aus dem Namen entfernen, oder die Installation zeigt eine                
-   Fehlermeldung. (`SD > files9 > Datei anklicken > umbenennen/installieren`)              
+    - Drückt `A` auf `Copy to 0:/gm9out`
+6. Wartet bis das konvertieren / kopieren fertig ist
+
+Die erstellte Datei liegt nun im `gm9out` Ordner auf der Speicherkarte.
+
+### Den Spieleheader exportieren (z.B. für Gateway / Sky3DS+)
+
+1. Spielkarte einlegen                
+
+2. Die `B` Taste halten beim einschalten um GodMode9 zu starten
+
+3. Geht auf `[C:] GAMECART` und wählt das mit `A` aus
+
+4. Drückt `A` auf der `-priv.bin` und wählt `Copy to 0:gm9out` aus
+
+Die erstellte Datei liegt nun im `gm9out` Ordner auf der Speicherkarte.
+
