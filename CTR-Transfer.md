@@ -22,7 +22,7 @@ CTR 11.4 für den new3DS gibt es hier: [11.4](https://mega.nz/#!jZEwGLJJ!-pXNZD0
    der Speicherkarte. `Firmware Version` `Region` `_ctrtransfer_` `Konsoltentyp`                 
    z.B. `9.2.0-20E_ctrtransfer_n3ds.bin` und `9.2.0-20E_ctrtransfer_n3ds.bin.sha`             
    E = Europe | n3ds = new3DS | o3ds = 2DS / old3DS                
-2. Startet `GodMode9`                 
+2. Startet `GodMode9` (`B` halten beim einschalten)                
 3. Geht in den Ordner der Transfer Datei > `[0: SDCARD] > files9]`        
 4. Wählt die `.bin` aus mit der `A` Taste
 5. Klickt auf `CTRNAND options... > Transfer image to CTRNAND`           
