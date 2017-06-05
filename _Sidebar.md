@@ -11,6 +11,9 @@
 >
 >[BS9 via HardwareMOD](https://github.com/LioMajor/Guide-v3/wiki/BS9-via-HardwareMOD)
 
+[BS9 updaten](https://github.com/LioMajor/Guide-v3/wiki/BS9%20updaten)           
+[Luma3DS updaten](https://github.com/LioMajor/Guide-v3/wiki/Luma3DS%20updaten)
+
 [Der Alltagsgebrauch](https://github.com/liomajor/Guide-v3/wiki/Alltagsgebrauch)    
 [Tools updaten](https://github.com/LioMajor/Guide-v3/wiki/Tools-updaten)                 
 [Software - Was ist was?](https://github.com/liomajor/Guide-v3/wiki/Software-Was-ist-was)    
