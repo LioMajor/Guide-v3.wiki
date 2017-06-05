@@ -14,7 +14,7 @@ und den emuNAND maximal bis Firmware ***11.2*** updaten (z.B. per [CTR Transfer]
 * Der Kartenslot ist nicht durch Software blockiert (mounten wie für Gateway)           
 * Kein 3D / Headtracking Fehler wie bei Gateway    
 * MSET muss nicht Downgegradet werden (Gateway kann mit einer .bin gestartet werden)    
-* Decrypt9 / emuNAND9 und diverse andere Tools beim einschalten
+* GodMode9 und diverse andere Tools beim einschalten
 * NTR kann direkt nachgeladen werden (bis FIRM 11.4)    
 * FIRM0/1 Schutz durch Luma3DS    
 * Die Konsole kann Software aller Regionen abspielen      
