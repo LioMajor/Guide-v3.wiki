@@ -104,21 +104,20 @@ Sicherheitsinformationen aktualisiert. GGF. erneut installieren!
 
 ### I - Die Konsole bootbar machen ohne Speicherkarte           
 
-1. Haltet `DPAD OBEN` beim einschalten gedrückt um das Bootmenü zu öffnen                 
-2. Startet `GodMode9`            
-3. Wählt die `SDCARD` aus (`A` zum wechseln und `B` für zurück)               
-4. Stellt den Cursor auf luma's `boot.firm` und drückt `Y`               
-5. Geht mit `B` ganz zurück und wählt dann `SYSNAND CTRNAND` aus             
-6. Drückt erneut `Y` und wählt dann `Copy path(s)` aus              
-7. Bestätigt das unlocken mit `A` und gebt die verlangte Tastenfolge ein            
-8. Haltet den `R` Trigger fest und drückt `START` (Konsole schaltet sich ab)            
-9. Entfernt die Speicherkarte und schaltet die Konsole mit gedrückter `SELECT`                 
+1. Haltet `B` beim einschalten gedrückt um `GodMode9` zu öffnen                 
+2. Wählt die `SDCARD` aus (`A` zum wechseln und `B` für zurück)               
+3. Stellt den Cursor auf luma's `boot.firm` und drückt `Y`               
+4. Geht mit `B` ganz zurück und wählt dann `SYSNAND CTRNAND` aus             
+5. Drückt erneut `Y` und wählt dann `Copy path(s)` aus              
+6. Bestätigt das unlocken mit `A` und gebt die verlangte Tastenfolge ein            
+7. Haltet den `R` Trigger fest und drückt `START` (Konsole schaltet sich ab)            
+8. Entfernt die Speicherkarte und schaltet die Konsole mit gedrückter `SELECT`                 
    wieder Taste ein (Luma's Konfigurationsmenü öffnet sich)                                 
-10. Legt **optional** (nicht zwingend) folgende Konfiguration fest:             
+9. Legt **optional** (nicht zwingend) folgende Konfiguration fest:             
     `(X) Enable game patching`          
     `(X) Show NAND or user string in System Settings`              
     `New 3DS CPU Clock+L2(X) (Nur bei einem new3DS!)`                  
-11. Speichert mit `START` die Einstellungen (Konsole bootet)                
+10. Speichert mit `START` die Einstellungen (Konsole bootet)                
 
 Die Speicherkarte kann jetzt wieder eingelegt werden,              
 und ab jetzt kann mit oder ohne die Konsole booten!             
@@ -132,7 +131,7 @@ und ab jetzt kann mit oder ohne die Konsole booten!
 Einschalten = Luma3DS
 Select      = Luma3DS Config
 DPAD DOWN   = Gateway
-DPAD UP     = CTR BootManager
+DPAD UP     = CTR BootManager (derzeit boot9strap 1.2 inkompatibel!)
 A           = Decrypt9
 B           = GodMode9
 X           = Hourglass9
@@ -145,4 +144,8 @@ Update forcen  = Gateway booten, sowie das Logo erscheint > R + SELECT halten
 arm9 / arm11 / otp.bin dumpen (wird still gemacht ohne Anzeige dazu)
 
 START + SELECT + X = Erstellen von boot9.bin / boot11.bin / otp.bin in /boot9strap
+
+Luma3DS Menü öffnen (jederzeit möglich)
+
+L + DPAD DOWN + SELECT gleichzeitig drücken
 ````
