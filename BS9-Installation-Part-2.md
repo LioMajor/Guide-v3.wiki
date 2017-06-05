@@ -146,9 +146,7 @@ Select      = Luma3DS Config
 Start       = Luma3DS Chainloader
 DPAD DOWN   = Gateway
 DPAD UP     = CTR BootManager (derzeit boot9strap 1.2 inkompatibel!)
-A           = Decrypt9
 B           = GodMode9
-X           = Hourglass9
 
 Menu           = Gateway booten, sowie das Logo erscheint > L + SELECT halten
 Update forcen  = Gateway booten, sowie das Logo erscheint > R + SELECT halten
