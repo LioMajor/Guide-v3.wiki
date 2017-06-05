@@ -9,7 +9,7 @@ Um die zu re-aktivieren benötigt man ticket.db, nnidsave.bin, friendsave.bin
 und seedsave.bin. Vor den Downgrade die Dateien exportieren um die nach den                  
 CTR Transfer wieder zu importieren wenn mindestens 1x gebootet wurde vorher!             
 
-### Der CTR Transfer mit Decrypt9
+### Der CTR Transfer mit GodMode9
 
 **EUR**
 
@@ -22,15 +22,12 @@ CTR 11.4 für den new3DS gibt es hier: [11.4](https://mega.nz/#!jZEwGLJJ!-pXNZD0
    der Speicherkarte. `Firmware Version` `Region` `_ctrtransfer_` `Konsoltentyp`                 
    z.B. `9.2.0-20E_ctrtransfer_n3ds.bin` und `9.2.0-20E_ctrtransfer_n3ds.bin.sha`             
    E = Europe | n3ds = new3DS | o3ds = 2DS / old3DS                
-2. Startet `Decrypt9`                 
-3. Geht ja nachdem in welchen NAND installiert werden soll auf `SysNAND Options`            
-   oder `EmuNAND Options` und dann `CTRNAND Transfer > Auto CTRNAND Transfer`                 
-4. Stellt sicher das die richtige Datei angezeigt wird, und bestätigt mit `A`               
-   eure Auswahl zum starten (Cursor hoch/runter zum Auswahl der Dateien).                   
-5. Erstellt wenn er fragt ein Backup mit `A`               
-   (Name kann mit den Cursor Tasten angepasst werden)                 
-   **Falls notwendig, lässt sich das angelegte Backup wiederherstellen**         
-6. Wartet bis der ctrtransfer eingespielt wurde                 
-(Das kann einiges an Zeit dauern - SHA Prüfung und diverse Fixes!)                  
+2. Startet `GodMode9`                 
+3. Geht in den Ordner der Transfer Datei > `[0: SDCARD] > files9]`        
+4. Wählt die `.bin` aus mit der `A` Taste
+5. Klickt auf `CTRNAND options... > Transfer image to CTRNAND`           
+   Ist ein sysNAND und emuNAND vorhanden, wählt aus wohin die          
+   Transfer Datei installiert werden soll!
 
 Wenn er fertig ist, wurde der CTR Transfer abgeschlossen.
+
