@@ -83,17 +83,16 @@ werden.
 
 ### H - FBI in die Health & Safety installieren:
 
-  1. Startet die Konsole mit gedrückten `DPAD OBEN`           
-  2. Öffnet aus der Liste `GodMode9`           
-  3. Geht auf `SDCARD` und wechselt in den `CIA` Ordner            
-  4. Drückt `A` auf die `FBI.CIA` und wählt            
+  1. Startet die Konsole mit gedrückter `B` Taste           
+  2. Geht auf `SDCARD` und wechselt in den `CIA` Ordner            
+  3. Drückt `A` auf die `FBI.CIA` und wählt            
      `CIA image options > Mount image to drive`            
-  5. Bei der `.app` `A` drücken und            
+  4. Bei der `.app` `A` drücken und            
      `NCCH Image Options > Inject to H&S` auswählen             
      Wird eine Auswahl angezeigt ob in sys oder emuNAND            
      installiert werden soll, wählt aus in welchen NAND FBI          
      jetzt injeziert werden soll!           
-  6. Entsperrt `(LVL1)` (`A` drücken und Code eingeben)           
+  5. Entsperrt `(LVL1)` (`A` drücken und Code eingeben)           
 
 Ist das abgeschlossen, wurden die Sicherheitsinformationen (Dreieck) mit FBI getauscht.
 
