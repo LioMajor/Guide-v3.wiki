@@ -4,7 +4,7 @@ kann bei neuerer BS9 wie folgt updaten:
 2. Kopiert dann die `boot9strap\SafeB9SInstaller.firm` in das Hauptverzeichnis
 3. Nennt die `SafeB9SInstaller.firm` um in `boot.firm` (Luma3DS wird überschrieben)
 4. Startet eure Konsole und lasst BS9 neu installieren
-5. Kopiert mindestens Luma3DS's 8.0 `boot.firm` in das Hauptverzeichnis (überschreiben)
+5. Updated Luma3DS wie hier beschrieben: [Luma3DS updaten](https://github.com/LioMajor/Guide-v3/wiki/Luma3DS%20updaten)
 
 **Wichtig!**
 
