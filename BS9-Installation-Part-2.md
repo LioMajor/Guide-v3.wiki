@@ -27,7 +27,7 @@ wenn die wichtigen Dateien bereits gesichert wurden:
 
   1. Verbindet eure Speicherkarte mit dem PC
   2. Sichert alle Dateien auf der Speicherkarte auf den PC
-  3. Startet das `3ds-multinand` im `Tools` Ordner
+  3. Startet die `3ds-multinand.exe` im `Tools` Ordner
   4. Stellt sicher das die richtige Speicherkarte ausgewählt ist
   5. Nand Number auf `1` stellen (per default)
   6. Drückt `Inject emuNAND`
