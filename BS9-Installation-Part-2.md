@@ -25,8 +25,6 @@ wenn die wichtigen Dateien bereits gesichert wurden:
 
 **Wer keinen emuNAND einsetzen will, kann diesen Punkt überspringen!**
 
-**3ds-multinand:**
-
   1. Verbindet eure Speicherkarte mit dem PC
   2. Sichert alle Dateien auf der Speicherkarte auf den PC
   3. Startet das `3ds-multinand` im `Tools` Ordner
@@ -36,18 +34,6 @@ wenn die wichtigen Dateien bereits gesichert wurden:
   7. Browset auf angelegtes Backup (NAND.BIN / emuNAND.BIN) und drückt `OK`           
      (Das Backup wird jetzt in eine nicht sichtbare Partition injeziert)
   8. Kopiert die gesicherten Dateien zurück auf die Speicherkarte
-
-**emuNAND9:**
-
-  1. Sichert den Inhalt der Speicherkarte auf den PC          
-  2. Startet die Konsole mit gedrückten `DPAD OBEN`
-  3. Wählt emuNAND9 aus der Liste aus und startet es mit `A`  
-  4. Setzt einen NAND ein in die Speicherkarte über `Complete XX NAND Setup`    
-     XX = emu (**für Gateway Nutzer!**) oder red (wenn nur eine CFW laufen soll).        
-     Kommt eine Fehlermeldung, kann die ignoriert und weiter gemacht werden!      
-     **Ist das fertig, ist die Speicherkarte leer!!!**    
-  5. Schaltet die Konsole aus und kopiert die Dateien   
-     vom PC zurück auf die Speicherkarte    
 
 -------------------------------------------------
 
