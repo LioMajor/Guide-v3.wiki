@@ -25,6 +25,7 @@
 [CIA Savegame Ex/Import](https://github.com/LioMajor/Guide-v3/wiki/CIA-Savegame-Export-Import)        
 [Icon Cache löschen](https://github.com/LioMajor/Guide-v3/wiki/Icon-Cache-l%C3%B6schen)                
 [CTR Transfer](https://github.com/LioMajor/Guide-v3/wiki/CTR-Transfer)             
+[BS9 Homebrew Launcher](https://github.com/LioMajor/Guide-v3/wiki/BS9%20Homebrew%20Launcher)          
 
 [NAND Größen](https://github.com/liomajor/Guide-v3/wiki/NAND%20Gr%C3%B6%C3%9Fen)    
 [Geräte Info](https://github.com/liomajor/Guide-v3/wiki/Ger%C3%A4te%20Info)    
