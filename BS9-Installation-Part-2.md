@@ -141,5 +141,5 @@ Update forcen  = Gateway booten, sowie das Logo erscheint > R + SELECT halten
 
 START + SELECT + X = Erstellen von boot9.bin / boot11.bin / otp.bin in /boot9strap
 
-Luma3DS Menü = L + DPAD DOWN + SELECT gleichzeitig drücken (jederzeit möglich)
+Rosalina Menü = L + DPAD DOWN + SELECT gleichzeitig drücken (jederzeit möglich)
 ````
