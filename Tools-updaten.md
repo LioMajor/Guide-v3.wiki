@@ -6,7 +6,7 @@ folgt:
    und entpackt die ZIP Datei
    
    [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases) |
-   [GodMode9](https://github.com/d0k3/GodMode9/releases) |
+   [GodMode9](https://github.com/d0k3/GodMode9/releases)
 2. Tauscht die Datei auf der Speicherkarte mit der neuen aus
    ```
    boot.firm        > \boot.firm
