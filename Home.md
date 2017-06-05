@@ -1,4 +1,4 @@
-### Tutorial zum installieren von boot9strap
+### Tutorial zum installieren von boot9strap 1.2
 
 Wer ***Gateway*** einsetzen möche, bitte die aktuellste Launcher.DAT verwenden      
 und den emuNAND maximal bis Firmware ***11.2*** updaten (z.B. per [CTR Transfer](https://github.com/LioMajor/Guide-v3/wiki/CTR-Transfer)).           
