@@ -25,13 +25,27 @@ wenn die wichtigen Dateien bereits gesichert wurden:
 
 **Wer keinen emuNAND einsetzen will, kann diesen Punkt überspringen!**
 
+_emuNAND Partition erstellen / NAND injezieren:_
+
   1. Verbindet eure Speicherkarte mit dem PC
   2. Sichert alle Dateien auf der Speicherkarte auf den PC
   3. Startet die `3ds-multinand.exe` im `Tools` Ordner
   4. Stellt sicher das die richtige Speicherkarte ausgewählt ist
   5. Nand Number auf `1` stellen (per default)
+  6. Drückt `Start Format` und wählt euer NAND Backup aus
+  7. Bestätigt mit `JA` zum injezieren des ersten NAND's      
+     (Sollte eine Fehlermeldung angezeigt werden > Wiederholen drücken)
+  8. Kopiert die gesicherten Dateien zurück auf die Speicherkarte
+
+_emuNAND Partition existiert bereits:_
+
+  1. Verbindet eure Speicherkarte mit dem PC
+  2. Sichert alle Dateien auf der Speicherkarte auf den PC
+  3. Startet die `3ds-multinand.exe` im `Tools` Ordner
+  4. Stellt sicher das die richtige Speicherkarte ausgewählt ist
+  5. Nand Number auf `1` stellen (Auswahl welche NAND Position aka multiNAND)
   6. Drückt `Inject emuNAND`
-  7. Browset auf angelegtes Backup (NAND.BIN / emuNAND.BIN) und drückt `OK`           
+  7. Wählt ein NAND Backup aus (NAND.BIN / emuNAND.BIN) und drückt `ÖFFNEN`           
      (Das Backup wird jetzt in eine nicht sichtbare Partition injeziert)
   8. Kopiert die gesicherten Dateien zurück auf die Speicherkarte
 
