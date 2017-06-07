@@ -147,6 +147,7 @@ Select      = Luma3DS Config
 Start       = Luma3DS Chainloader
 DPAD DOWN   = Gateway
 B           = GodMode9
+X           = Decrypt9
 
 Menu           = Gateway booten, sowie das Logo erscheint > L + SELECT halten
 Update forcen  = Gateway booten, sowie das Logo erscheint > R + SELECT halten
