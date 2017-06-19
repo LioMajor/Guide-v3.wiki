@@ -12,7 +12,7 @@
 
 -------------------------------------------------
 
-Schliesst das Netzteil an eure Konsole an mit diese dauerhaft mit   
+Schliesst das Netzteil an eure Konsole an damit diese dauerhaft mit   
 Strom versorgt ist!    
    
 Exploits sind nie unfehlbar, es kann dazu kommen das Hombrew   
@@ -27,7 +27,7 @@ nicht richtig startet und Ihr es erneut probieren müsst.
 2. Kopiert den Inhalt von `FUER-DIE-SPEICHERKARTE` in das Hauptverzeichnis der Speicherkarte.     
 3. Legt die Speicherkarte in eure Konsole ein   
 
-**Zur Sicherheit mit ein Backup von dem NAND besteht,                
+**Zur Sicherheit damit ein Backup von dem NAND besteht,                
 erstellen wir hier jetzt eine Sicherheitskopie ('NAND.BIN')!**              
 
 _Für diejenigen die **A9LH** bereits einsetzen:_
@@ -38,7 +38,7 @@ der Speicherkarte erwartet wird. Das kann zum Beispiel sein:
 * SPEICHERKARTE:\arm9loaderhax_si.bin       
 * SPEICHERKARTE:\a9lh\BootManager\bootctr9.bin
 
-Kopiert und/oder benennt in einem solchen Fall die `arm9loaderhax.bin` um mit eure Konsole         
+Kopiert und/oder benennt in einem solchen Fall die `arm9loaderhax.bin` um damit eure Konsole         
 starten kann. Wenn alles richtig gemacht wurde, öffnet sich der BootManager mit 2 Tools.
 
 -------------------------------------------------
