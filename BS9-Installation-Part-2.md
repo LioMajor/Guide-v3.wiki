@@ -1,7 +1,7 @@
 ### D - Daten sichern
 
 Kopiert den `boot9strap` Ordner und die `NAND.BIN / SHA`                 
-von der Speicherkarte an einen sicheren Ort mit Ihr die            
+von der Speicherkarte an einen sicheren Ort damit Ihr die            
 Daten **NIEMALS** verliert!             
 
 -------------------------------------------------
