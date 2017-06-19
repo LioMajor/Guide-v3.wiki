@@ -17,6 +17,6 @@
     `win32diskimager` an und mit `write` wird diese geschrieben.
     (ggf. muss der Pfad und Name von Hand eingegeben werden)
 
-Sichert euch den gesammten `HardwareMOD` Ordner mit Ihr die Daten nicht verliert!
+Sichert euch den gesammten `HardwareMOD` Ordner damit Ihr die Daten nicht verliert!
 
 Weiter geht es mit: [BS9 Installation Part 1 Punkt A](https://github.com/LioMajor/Guide-v3/wiki/BS9-Installation-Part-1) (Punkt B bis C kann übersprungen werden!)
