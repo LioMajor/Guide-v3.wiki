@@ -147,6 +147,7 @@ Select      = Luma3DS Config
 Start       = Luma3DS Chainloader
 DPAD DOWN   = Gateway
 DPAD UP     = CTR BootManager
+DPAD LEFT   = emuNAND9
 B           = GodMode9
 X           = Decrypt9
 Y           = Hourglass9
