@@ -18,7 +18,7 @@
   zu verwenden (max. 32 GB SD**HC**) um Fehler beim arbeiten mit                 
   NAND zu vermeiden!                     
 
-* Das BS9 Pack - 1.05: [MD5 - EBB263F5A96C3DCC6AB4001B11E7D8DC](https://mega.nz/#!fd0k2KwB!ZpZZWC-R7XUY27LQoLHv6cKFEdc_S_yTPSMLYC82Aok)    
+* Das BS9 Pack - 1.05: [MD5 - AAEB5DDB39F2476EEECDE1EC2E337412](https://mega.nz/#!OI0TgQDQ!3ORCoH-zxYWzst76nS4Lh4LCSnhAv0Lgd-XselXwX-g)    
   (Es wird zum entpacken ein aktuelles RAR5 benötigt)               
 
 Alternativ: Einen 2/(n)3DS (XL) mit A9LH installiert         
