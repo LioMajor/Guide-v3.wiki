@@ -168,7 +168,7 @@ _Für Firmware 9.0-XX bis 11.3-XX_
 BS9 wurde installiert und ist einsatzbereit nach Neustart der Konsole!
 
 Sollte die Installation fehlschlagen und die Konsole nicht             
-mehr booten, wird ein HardwareMOD benötigt um das zu           
-beheben!        
+mehr booten, wird ein HardwareMOD oder NTRHack (NDS Flashkarte)            
+benötigt um das zu beheben!        
 
 Weiter geht es mit: [BS9 Installation - Part 2](https://github.com/LioMajor/Guide-v3/wiki/BS9-Installation-Part-2)
