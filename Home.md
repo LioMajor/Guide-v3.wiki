@@ -24,9 +24,9 @@ _Ohne eingelegte Speicherkarte startet Luma3DS aus dem NAND_
 
 **Risiken:**    
 > Sowie mit dem _sysNAND_ gearbeitet wird besteht die Chance zu bricken    
-> und kann im Worst Case einen _HardwareMod_ benötigen um die Konsole    
-> wiederherzustellen. Auch wenn die Chance dabei sehr gering ist, sollte man   
-> sich dessen bewusst sein.   
+> und kann im Worst Case einen _HardwareMod_ oder _NTRHACK_ (NDS Flashkarte)     
+> benötigen um die Konsole wiederherzustellen. Auch wenn die Chance dabei    
+> sehr gering ist, sollte man sich dessen bewusst sein.   
 
 **Ausschluss:**
 > Der Ersteller von diesem Tutorial ist in keiner Weise für irgendwelche    
