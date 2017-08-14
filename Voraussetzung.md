@@ -1,7 +1,7 @@
 ### Voraussetzung:               
 
-* Über einen [HardwareMOD](https://github.com/LioMajor/Guide-v3/wiki/BS9-via-HardwareMOD) oder NTRHACK kann jederzeit BS9 installiert werden             
-  (Für den [NTRHACK](https://github.com/kitling/ntrboot_flasher/releases) wird eine taugliche NDS Flashkarte benötigt)             
+* Über einen [HardwareMOD](https://github.com/LioMajor/Guide-v3/wiki/BS9-via-HardwareMOD) oder NTRBOOTHAX kann jederzeit BS9 installiert werden             
+  (Für den [NTRBOOTHAX](https://github.com/kitling/ntrboot_flasher/releases) wird eine taugliche NDS Flashkarte benötigt)             
         
 * Bis maximal FW 11.3 kann über verschiedene Möglichkeiten BS9 installiert           
   werden (FW 4.X / 6.X NDS Flashkarte | 4.X - 8.1 Browser | 9.X - 11.3 [HBL](https://github.com/liomajor/Guide-v3/wiki/HBL-starten))          
