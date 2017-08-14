@@ -23,8 +23,8 @@ und den emuNAND maximal bis Firmware ***11.2*** updaten (z.B. per [CTR Transfer]
 _Ohne eingelegte Speicherkarte startet Luma3DS aus dem NAND_
 
 **Risiken:**    
-> Sowie mit dem _sysNAND_ gearbeitet wird besteht die Chance zu bricken    
-> und kann im Worst Case einen _HardwareMod_ oder _NTRHACK_ (NDS Flashkarte)     
+> Sowie mit dem _sysNAND_ gearbeitet wird besteht die Chance zu bricken und   
+> kann im Worst Case einen _HardwareMod_ oder _NTRBOOTHAX_ (NDS Flashkarte)     
 > benötigen um die Konsole wiederherzustellen. Auch wenn die Chance dabei    
 > sehr gering ist, sollte man sich dessen bewusst sein.   
 
